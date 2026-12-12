@@ -134,10 +134,10 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #555555; 
-  width: 52.582%;
+  width: 52.577%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
-  width: 34.265%;
+  width: 34.263%;
 " class="progress-item"></span><span style="
   background-color: #f34b7d; 
   width: 6.350%;
@@ -146,7 +146,7 @@ div.ellipsis {
   width: 1.276%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 1.148%;
+  width: 1.152%;
 " class="progress-item"></span><span style="
   background-color: #a270ba; 
   width: 1.113%;
@@ -217,6 +217,9 @@ div.ellipsis {
   background-color: #00ADD8; 
   width: 0.013%;
 " class="progress-item"></span><span style="
+  background-color: #ec915c; 
+  width: 0.013%;
+" class="progress-item"></span><span style="
   background-color: #EB8CEB; 
   width: 0.012%;
 " class="progress-item"></span><span style="
@@ -228,9 +231,6 @@ div.ellipsis {
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.011%;
-" class="progress-item"></span><span style="
-  background-color: #ec915c; 
-  width: 0.010%;
 " class="progress-item"></span><span style="
   background-color: #dd1100; 
   width: 0.010%;
@@ -399,7 +399,7 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">Python</span>
-  <span class="percent">34.27%</span>
+  <span class="percent">34.26%</span>
 </li>
 <li style="animation-delay: 450ms;">
   <svg 
@@ -821,6 +821,22 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
+      style="fill: #ec915c;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">Zig</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 4500ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
       style="fill: #EB8CEB;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -833,7 +849,7 @@ div.ellipsis {
   <span class="lang">XSLT</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 4500ms;">
+<li style="animation-delay: 4650ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -849,7 +865,7 @@ div.ellipsis {
   <span class="lang">MoonBit</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 4650ms;">
+<li style="animation-delay: 4800ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -865,7 +881,7 @@ div.ellipsis {
   <span class="lang">Swift</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 4800ms;">
+<li style="animation-delay: 4950ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -879,22 +895,6 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
-  <span class="percent">0.01%</span>
-</li>
-<li style="animation-delay: 4950ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
-      style="fill: #ec915c;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">Zig</span>
   <span class="percent">0.01%</span>
 </li>
 <li style="animation-delay: 5100ms;">
