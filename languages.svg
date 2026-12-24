@@ -134,7 +134,7 @@ div.ellipsis {
 <span class="progress">
 <span style="
   background-color: #555555; 
-  width: 52.548%;
+  width: 52.547%;
 " class="progress-item"></span><span style="
   background-color: #3572A5; 
   width: 34.242%;
@@ -146,10 +146,10 @@ div.ellipsis {
   width: 1.275%;
 " class="progress-item"></span><span style="
   background-color: #dea584; 
-  width: 1.201%;
+  width: 1.204%;
 " class="progress-item"></span><span style="
   background-color: #a270ba; 
-  width: 1.119%;
+  width: 1.120%;
 " class="progress-item"></span><span style="
   background-color: #6E4C13; 
   width: 0.564%;
@@ -223,14 +223,14 @@ div.ellipsis {
   background-color: #EB8CEB; 
   width: 0.012%;
 " class="progress-item"></span><span style="
-  background-color: #b92381; 
-  width: 0.012%;
-" class="progress-item"></span><span style="
   background-color: #F05138; 
   width: 0.012%;
 " class="progress-item"></span><span style="
   background-color: #663399; 
   width: 0.011%;
+" class="progress-item"></span><span style="
+  background-color: #b92381; 
+  width: 0.010%;
 " class="progress-item"></span><span style="
   background-color: #dd1100; 
   width: 0.010%;
@@ -853,22 +853,6 @@ div.ellipsis {
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
-      style="fill: #b92381;" 
-      viewBox="0 0 16 16" 
-      version="1.1" 
-      width="16" 
-      height="16"
-  ><path 
-      fill-rule="evenodd" 
-      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
-  ></path></svg>
-  <span class="lang">MoonBit</span>
-  <span class="percent">0.01%</span>
-</li>
-<li style="animation-delay: 4800ms;">
-  <svg 
-      xmlns="http://www.w3.org/2000/svg" 
-      class="octicon"
       style="fill: #F05138;" 
       viewBox="0 0 16 16" 
       version="1.1" 
@@ -881,7 +865,7 @@ div.ellipsis {
   <span class="lang">Swift</span>
   <span class="percent">0.01%</span>
 </li>
-<li style="animation-delay: 4950ms;">
+<li style="animation-delay: 4800ms;">
   <svg 
       xmlns="http://www.w3.org/2000/svg" 
       class="octicon"
@@ -895,6 +879,22 @@ div.ellipsis {
       d="M8 4a4 4 0 100 8 4 4 0 000-8z"
   ></path></svg>
   <span class="lang">CSS</span>
+  <span class="percent">0.01%</span>
+</li>
+<li style="animation-delay: 4950ms;">
+  <svg 
+      xmlns="http://www.w3.org/2000/svg" 
+      class="octicon"
+      style="fill: #b92381;" 
+      viewBox="0 0 16 16" 
+      version="1.1" 
+      width="16" 
+      height="16"
+  ><path 
+      fill-rule="evenodd" 
+      d="M8 4a4 4 0 100 8 4 4 0 000-8z"
+  ></path></svg>
+  <span class="lang">MoonBit</span>
   <span class="percent">0.01%</span>
 </li>
 <li style="animation-delay: 5100ms;">
